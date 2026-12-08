@@ -1,0 +1,42 @@
+{
+  "idx": 7000,
+  "pair": [
+    4,
+    23
+  ],
+  "seed": 2021,
+  "device": "cuda:0",
+  "started_at": "2026-12-08T00:40:49+00:00",
+  "finished_at": "2026-12-08T01:11:29+00:00",
+  "elapsed_seconds": 1839.3093801774085,
+  "stages_seconds": {
+    "setup": 0.22099632397294044,
+    "generation": 1596.191077861935,
+    "evaluation": 241.50344796851277
+  },
+  "metrics": {
+    "vina_t1": -9.405666666666667,
+    "vina_t2": -10.602,
+    "vina_sum": -20.007666666666665,
+    "vina_weaker": -9.405666666666667,
+    "qed": 0.7445907464103437,
+    "sa": 0.53,
+    "dual_hit": 0.6666666666666666,
+    "feasible_dual_hit": 0.6666666666666666,
+    "diversity": 0.19999999999999996
+  },
+  "molecule_count": 3,
+  "stage_counts": {
+    "full_pool": 4,
+    "rescue_pool": 0,
+    "shortlist_pool": 4,
+    "union_pool": 8
+  },
+  "input_sha256": "a6b37df2ab528100c67e2fc38a4ff88c60d452e4e2c9b22c736bc4f8c9b2729c",
+  "checkpoint_sha256": "8977821339ba31b7103b46835ef4ddbf7f15f3f2efc5cb1f2a405e7905b09db6",
+  "files": {
+    "ligands.sdf": "f5856bba4e2d87dba6ba35857284fa283568a10b3917032ce32fac8618e7555d",
+    "metrics.csv": "4086324f54c01a3bfaa1ab0d6028b8e2424e327c92cb2b5eb00dd5a58b281fee",
+    "run.log": "91c9f0f4b1291fe6b4adf9fd7d7a8abbebdff0999165683233f8e82e1583958a"
+  }
+}

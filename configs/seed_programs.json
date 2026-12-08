@@ -1,0 +1,23 @@
+[
+  {
+    "name": "refprior_guided_v4",
+    "stage": "direct",
+    "start_t": 180,
+    "prior_blend": 0.08,
+    "temporal_noise_enabled": true,
+    "temporal_noise_scale": 0.036,
+    "temporal_noise_early": 1.20,
+    "temporal_noise_mid": 0.28,
+    "temporal_noise_late": 0.04,
+    "temporal_noise_anchor_weight": 0.48,
+    "temporal_noise_anchor_early": 0.58,
+    "temporal_noise_anchor_mid": 0.34,
+    "temporal_noise_anchor_late": 0.12,
+    "temporal_noise_conflict_early": 0.12,
+    "temporal_noise_conflict_mid": 0.32,
+    "temporal_noise_conflict_late": 0.08,
+    "temporal_noise_conflict_gain": 0.14,
+    "temporal_noise_conflict_floor": 1.01,
+    "temporal_noise_clip": 0.24
+  }
+]

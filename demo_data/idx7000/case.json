@@ -1,0 +1,15 @@
+{
+  "idx": 7000,
+  "pair": [
+    4,
+    23
+  ],
+  "reference_smiles": [
+    "C#CCC(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1",
+    "CC(=Cc1csc(C)n1)C1CC2OC2(C)CCCC(C)C(O)C(C)C(=O)C(C)(C)C(O)CC(=O)N1"
+  ],
+  "vina_thresholds": [
+    -9.388,
+    -3.679
+  ]
+}

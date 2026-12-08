@@ -1,0 +1,15 @@
+{
+  "idx": 8000,
+  "pair": [
+    353,
+    346
+  ],
+  "reference_smiles": [
+    "NCCCNCCSP(=O)(O)O",
+    "NCC(=O)CCC(=O)O"
+  ],
+  "vina_thresholds": [
+    -4.352,
+    -5.005
+  ]
+}

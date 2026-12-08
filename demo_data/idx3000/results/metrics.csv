@@ -1,0 +1,4 @@
+rank,smiles,vina_t1,vina_t2,vina_sum,vina_weaker,qed,sa,dual_hit,feasible_dual_hit
+1,NC(=O)c1cc2c3c(cccc3c1)C(=O)C1=C2C(=NF)CC(=C=O)C1,-9.149,-8.038,-17.186999999999998,-8.038,0.8132031493330201,0.71,0,0
+2,NC(=O)NCCN(CC1=NC(=O)NN(C(=O)O)C1)C1=COCC=C1,-8.575,-6.57,-15.145,-6.57,0.5099073308467709,0.65,0,0
+3,NCc1cc2c3c(cccc3c1)C(=O)C1=C2C(=NF)CC(=C=O)C1,-8.837,-7.509,-16.346,-7.509,0.82054082297013,0.7,0,0

@@ -1,0 +1,15 @@
+{
+  "idx": 4500,
+  "pair": [
+    420,
+    274
+  ],
+  "reference_smiles": [
+    "O=c1n(CCCN2CCN(c3cccc(Cl)c3)CC2)nc2ccccn12",
+    "COc1cccc2c1C(=O)c1c(O)c3c(c(O)c1C2=O)CC(O)(C(=O)CO)CC3OC1CC(N)C(O)C(C)O1"
+  ],
+  "vina_thresholds": [
+    -9.908,
+    -10.196
+  ]
+}
